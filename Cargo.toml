@@ -12,7 +12,7 @@ csv = "1.4"
 directories = "6"
 eframe = { version = "0.37", features = ["persistence"] }
 egui = "0.37"
-egui_extras = "0.37"
+egui_extras = "0.38"
 egui_material_icons = "0.9"
 rand = "0.10.1"
 rfd = "0.17"
